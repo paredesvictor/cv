@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Paredes – CV</title>
+  <meta name="description" content="Victor Paredes – HCI and music technology researcher working on movement-sound interaction and accessible music-making.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1c1c1e;
+      --muted: #5f6368;
+      --accent: #1f5fbf;
+      --rule: #e3e5e8;
+      --max: 820px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14161a;
+        --fg: #e6e7e9;
+        --muted: #9aa0a6;
+        --accent: #7fb0ff;
+        --rule: #2a2d33;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main { max-width: var(--max); margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+
+    header h1 { margin: 0 0 .25rem; font-size: 2rem; letter-spacing: .02em; }
+    header .contact { color: var(--muted); font-size: .95rem; }
+    header .contact span + span::before { content: " · "; }
+    header .tagline { margin: 1rem 0 0; }
+
+    nav { margin: 1.5rem 0 0; padding: .6rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: .92rem; }
+    nav a { margin-right: 1rem; white-space: nowrap; }
+
+    section { margin-top: 2.5rem; }
+    h2 {
+      font-size: 1.15rem; text-transform: uppercase; letter-spacing: .08em;
+      margin: 0 0 1rem; padding-bottom: .35rem; border-bottom: 2px solid var(--rule);
+    }
+    h3 { font-size: 1rem; margin: 1.6rem 0 .5rem; color: var(--muted); font-weight: 600; }
+
+    .entry { margin: 0 0 1.5rem; }
+    .entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+    .entry-title { font-weight: 600; }
+    .entry-date { color: var(--muted); font-size: .92rem; white-space: nowrap; }
+    .entry-sub { color: var(--muted); font-size: .95rem; margin: 0; }
+    ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+    li { margin: .15rem 0; }
+
+    dl.rows { margin: 0; display: grid; grid-template-columns: 5.5rem 1fr; gap: .4rem 1rem; }
+    dl.rows dt { color: var(--muted); font-variant-numeric: tabular-nums; }
+    dl.rows dd { margin: 0; }
+
+    ul.plain { list-style: none; padding: 0; }
+    ul.plain li { margin: 0 0 .8rem; }
+    .award { font-weight: 600; }
+
+    table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+    th, td { text-align: left; padding: .35rem .5rem .35rem 0; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--rule); }
+    td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+    .print-btn { font: inherit; font-size: .85rem; background: none; border: 1px solid var(--rule); color: var(--muted); padding: .2rem .6rem; border-radius: 4px; cursor: pointer; }
+    .print-btn:hover { color: var(--fg); border-color: var(--muted); }
+
+    @media (max-width: 560px) {
+      dl.rows { grid-template-columns: 1fr; gap: 0; }
+      dl.rows dt { margin-top: .6rem; }
+    }
+    @media print {
+      :root { --bg: #fff; --fg: #000; --muted: #444; --accent: #000; --rule: #bbb; }
+      main { padding: 0; max-width: none; }
+      nav, .print-btn, footer { display: none; }
+      a { text-decoration: none; }
+      section { break-inside: avoid-page; margin-top: 1.5rem; }
+      .entry { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Victor Paredes</h1>
+    <div class="contact">
+      <span><a href="mailto:paredvic@gmail.com">paredvic@gmail.com</a></span>
+      <span>Paris</span>
+      <span><a href="https://cv.hal.science/victor-paredes">HAL</a></span>
+      <span><a href="https://github.com/paredesvictor">GitHub</a></span>
+    </div>
+    <p class="tagline">HCI and music technology researcher working on movement-sound interaction and accessible music-making, with a focus on co-design with people with disabilities.</p>
+    <button class="print-btn" onclick="window.print()">Print / save as PDF</button>
+  </header>
+
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#publications">Publications &amp; talks</a>
+    <a href="#skills">Skills</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#additional">Additional</a>
+  </nav>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <h2>Research and development experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Postdoctoral Research, Loop Team (formerly LOKI), INRIA Lille</span>
+        <span class="entry-date">April 2026 – June 2027</span>
+      </div>
+      <p class="entry-sub">APPROPRIATE ANR project on software customization by end-users. Advisors: Bruno Fruchard and Mathieu Nancel.</p>
+      <ul>
+        <li>Investigating how end-user software customization is studied and defined by the HCI community</li>
+        <li>Leading a systematic literature review on end-user software customization</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Freelance Interaction Design and Research, AURA project, asbl Minuit47</span>
+        <span class="entry-date">Since September 2025</span>
+      </div>
+      <p class="entry-sub">Music accessibility project co-developed with Benjamin Gabriel (<a href="https://www.minuit47-ciesanggenes.com/en/aura">project page</a>)</p>
+      <ul>
+        <li>Developed musical objects and interactions based on movement sensors, piezo-resistive sensors, and EMGs</li>
+        <li>Participated in a 4-week residency in Luxembourg and Metz to develop and test the system</li>
+        <li>Conducted weekly workshops for 4 months with autistic participants at EAM Gaïa93</li>
+        <li>Participated in the dissemination of the system in public places and at the JIM conference (young researcher award)</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Freelance Research and Development, Association Antoine Alléno</span>
+        <span class="entry-date">April 2025 – March 2026</span>
+      </div>
+      <p class="entry-sub">Interaction designer and developer for the OTO mobile app: driving sonification solution to reduce traffic risks and accidents</p>
+      <ul>
+        <li>Designed the car dynamics to sound interaction in collaboration with sound designer Roland Cahen</li>
+        <li>Prototyped a web demonstrator of the sonification using smartphone sensors for Vivatech 2025</li>
+        <li>Developed a C++ library to interface OTO’s audio engine with the <a href="https://develter.com">Develter</a> driving simulator</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Research and Development, Movement Music Sound Interaction Team, IRCAM</span>
+        <span class="entry-date">Sept. – Dec. 2024</span>
+      </div>
+      <p class="entry-sub">4-month contract on the <a href="https://artsconvergences.com/koral/">Koral</a> project for Arts Convergence</p>
+      <ul>
+        <li>Participated in the development of a musical interaction system for people with motor and/or intellectual disabilities</li>
+        <li>Implemented client-side visual interfaces in the web (JS, CSS, HTML with Lit components)</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">PhD Research, Movement Music Sound Interaction Team, IRCAM – Sorbonne Université</span>
+        <span class="entry-date">2020 – 2024</span>
+      </div>
+      <p class="entry-sub"><em>Exploration in Movement-Sound Interactive Systems</em> (<a href="https://theses.fr/2024SORUS425">theses.fr</a>). Supervised by Frédéric Bevilacqua and Jules Françoise.</p>
+      <p class="entry-sub">Research at the intersection of Computer Engineering, HCI, and Research-Creation:</p>
+      <ul>
+        <li>Conducted interviews with artists to contextualize learning and appropriation in artistic and pedagogical settings</li>
+        <li>Designed <em>polyspring</em>, a custom Python library that enables CataRT 2D sound grain distributions</li>
+        <li>Designed <em>mosX</em>, a movement-sound interaction system in Max to explore 2D sound spaces with movement sensors</li>
+        <li>Conducted a controlled study analyzing sound exploration via body posture</li>
+        <li>Developed and applied quantitative and qualitative metrics to characterize user learning behaviors</li>
+        <li>Engaged in first-person, performance-based research to study experiential and creative dimensions of those systems</li>
+      </ul>
+      <p class="entry-sub" style="margin-top:.6rem">Associated projects:</p>
+      <ul>
+        <li><em>Sympoiesis</em> – music composer for a piece by Laurane Legoff with four dancers, Central Saint Martins, London</li>
+        <li><em>Circus Lab</em> – interaction designer for a collaboration between researchers and circus artists, Cirque Electrique, Paris</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education">
+    <h2>Education</h2>
+
+    <h3>Diplomas</h3>
+    <dl class="rows">
+      <dt>2024</dt><dd>PhD in Computer Science, Sorbonne Université</dd>
+      <dt>2020</dt><dd>Diploma from the École Normale Supérieure Paris-Saclay, Mechanical Engineering</dd>
+      <dt>2020</dt><dd>Master in Acoustics, Signal Processing and Computer Science Applied to Music, Sorbonne Université</dd>
+      <dt>2018</dt><dd>Master in Higher Education Teaching in Mechanical Engineering, ENS Paris-Saclay</dd>
+      <dt>2018</dt><dd>Laureate of the Agrégation in Engineering Science, spec. Mechanics, Créteil Academy</dd>
+    </dl>
+
+    <h3>Training</h3>
+    <dl class="rows">
+      <dt>2020–2024</dt><dd><strong>Doctorate</strong> – Doctoral School of Computer Science, Telecommunications, and Electronics, Sorbonne Université</dd>
+      <dt>2019–2020</dt><dd><strong>Master 2 ATIAM</strong> – Acoustics, Signal Processing and Computer Science Applied to Music, Sorbonne Université</dd>
+      <dt>2017–2018</dt><dd><strong>Master 2 FESup</strong> – Higher Education Teaching in Mechanical Engineering, ENS Paris-Saclay</dd>
+      <dt>2016–2017</dt><dd><strong>Master 1 MMS</strong> – Mechanics of Materials and Structures, ENS Paris-Saclay</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section id="publications">
+    <h2>Scientific publications and presentations</h2>
+
+    <h3>Publications</h3>
+    <ul class="plain">
+      <li>
+        Paredes, Victor, Benjamin Gabriel. “Une surface sonore interactive pour l’accessibilité musicale.” <em>Journées d’Informatique Musicale (JIM) 2026</em>, Lille, France.
+        <a href="https://hal.science/hal-05663310">hal-05663310</a> · <span class="award">Young researcher award</span>
+      </li>
+      <li>
+        Paredes, Victor. “Exploration in Movement-Sound Interactive Systems.” PhD diss., Sorbonne Université, 2024.
+        <a href="https://theses.hal.science/tel-04901689">tel-04901689</a>
+      </li>
+      <li>
+        Paredes, Victor, Frédéric Bevilacqua, and Jules Françoise. “Polyspring: A python toolbox to manipulate 2-d sound database representations.” <em>Sound and Music Computing (SMC) 2023</em>.
+        <a href="https://doi.org/10.5281/zenodo.8399016">DOI</a>
+      </li>
+      <li>
+        Paredes, Victor, Jules Françoise, and Frédéric Bevilacqua. “Entangling Practice with Artistic and Educational Aims: Interviews on Technology-based Movement-Sound Interactions.” <em>New Interfaces for Musical Expression (NIME) 2022</em>.
+        <a href="https://doi.org/10.21428/92fbeb44.5b9ac5ba">DOI</a>
+      </li>
+    </ul>
+
+    <h3>Presentations</h3>
+    <dl class="rows">
+      <dt>2026</dt><dd>Presentation of a long paper at Journées d’Informatique Musicale, Université de Lille</dd>
+      <dt>2025</dt><dd>Practitioner talk and demo at the Web Audio Conference, IRCAM, Paris</dd>
+      <dt>2024</dt><dd>PhD Defense, IRCAM, Paris (<a href="https://youtu.be/Ec5bI_Vudp0">video</a>)</dd>
+      <dt>2023</dt><dd>Presentation of a long paper at the SMC 2023 conference, KTH, Stockholm</dd>
+      <dt>2023</dt><dd>Ma thèse en 180 secondes, Sorbonne Université final, Paris (<a href="https://youtu.be/Xm9YPoukp88?t=7721">video</a>)</dd>
+      <dt>2022</dt><dd>Presentation of a long paper at the NIME 2022 conference, online</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <h3>Scientific studies</h3>
+    <ul>
+      <li>Experimental protocol design, data collection and measurements, semi-directed interviews</li>
+      <li>Quantitative data analysis: data validity, statistical significance, mean comparison (mixed models, RM-ANOVA)</li>
+      <li>Qualitative data analysis: interview transcription, reflexive thematic analysis</li>
+      <li>Processes of research-creation such as performance-led research in the wild</li>
+      <li>Scientific communication: scientific writing using LaTeX and Typst</li>
+    </ul>
+
+    <h3>Programming</h3>
+    <ul>
+      <li>Interactive music systems: Max/MSP, Max for Live, Ableton Live, Gen, CataRT</li>
+      <li>Physical computing: movement, piezo-resistive and EMG sensors, Arduino, basic electronics</li>
+      <li>Data analysis and software design with Python: pandas, numpy, scipy, matplotlib, seaborn, torch, tkinter, toga</li>
+      <li>Web-based applications (JS, Web Audio API, HTML, CSS)</li>
+      <li>Simple low-level programming (C++)</li>
+      <li>3-D design for virtual environments (Unity, Unreal Engine, Blender) or mechanical engineering (Catia, Solidworks)</li>
+    </ul>
+
+    <h3>Languages</h3>
+    <ul>
+      <li>French (native), English (Cambridge C1), Spanish (Cervantes DELE B2)</li>
+    </ul>
+  </section>
+
+  <!-- ===================== TEACHING ===================== -->
+  <section id="teaching">
+    <h2>Teaching experience</h2>
+    <p>Non-Tenured Teaching Fellow, Sorbonne Université (2020–2024) – 76h lectures (L), 270h tutorials (T)</p>
+    <table>
+      <thead>
+        <tr><th>Level</th><th>Course</th><th>Hours</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bachelor 3</td><td>Strength of Materials (Course Coordinator)</td><td class="num">60h L · 90h T</td></tr>
+        <tr><td>Bachelor 3</td><td>Kinematics of Rigid Body</td><td class="num">70h T</td></tr>
+        <tr><td>Bachelor 2</td><td>Differential Geometry and Vector Calculus</td><td class="num">40h T</td></tr>
+        <tr><td>Bachelor 3</td><td>Tutorship in Mechanics and Thermodynamics</td><td class="num">45h T</td></tr>
+        <tr><td>Bachelor 1</td><td>Mechanical Physics</td><td class="num">24h T</td></tr>
+        <tr><td>Master 2</td><td>JavaScript – Web Audio API</td><td class="num">16h L</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ===================== ADDITIONAL ===================== -->
+  <section id="additional">
+    <h2>Additional experience</h2>
+
+    <h3>Research service and supervision</h3>
+    <ul>
+      <li>Reviewer for Creativity &amp; Cognition 2022, NIME 2023, IHM 2024, DIS 2024, DIS 2025</li>
+      <li>Co-supervision of an M2 internship and supervision of two L3 internships in Mechanical Engineering</li>
+    </ul>
+
+    <h3>Freelance</h3>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Computer Music Developer for composer Roland Cahen</span>
+        <span class="entry-date">2025 – ongoing</span>
+      </div>
+      <ul>
+        <li>Development of a set of Max Gen objects for the manipulation of multichannel streams for sound design and spatialization</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Last updated December 2026.</p>
+  </footer>
+
+</main>
+</body>
+</html>
